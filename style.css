@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    text-align: center;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 16px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    font-family: "Montserrat", sans-serif;
+
+    background-image: url(./assets/background.png);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.navbar {
+    width: 100%;
+}
+
+.navbar ul{
+    list-style: none;
+    background-color: #756268;
+    padding: 0px;
+    margin: 16px;
+    display: flex;
+    justify-content: center;
+    border-radius: 15px;
+}
+
+.navbar li {
+    float: left;
+}
+
+.navbar a{
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+}
+
+.navbar a:hover {
+    background-color: #CA5329;
+    border-radius: 15px;
+}
+
+.container {
+    background-color: rgba(117, 98, 104, 0.9);
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    padding: 10px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    overflow-y: auto;
+    text-align: justify;
+}
+
+.container h2 {
+    color: white;
+}
+
+.container p {
+    color: white;
+}
+
+.carrossel {
+    box-shadow: 2px 2px 4px black;
+    overflow: hidden;
+    height: 450px;
+    width: 450px;
+    border-radius: 20px;
+}
+
+.contfotos {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    transform: translateX(0);
+}
+
+.contfotos img {
+    object-fit: cover;
+    height: 450px;
+    width: 450px;
+}
+
+.playlist {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.character-card {
+    display: flex;
+    align-items: left;
+    background-color: #CA5329;
+    border-radius: 20px;
+    padding: 15px;
+    width: 400px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin: 10px auto;
+}
+
+.character-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 15px;
+    object-fit: cover;
+    margin-right: 20px;
+}
+
+.character-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+}
+
+.character-info h2{
+    margin: 0 0 10px 0;
+    font-size: 1.3em;
+    text-align: left;
+}
+
+.character-info p {
+    margin: 0px 0;
+    font-size: 1em;
+    text-align: left;
+}
+
+.list ul{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+}
+
+.list li{
+    margin-top: 10px;
+}
+
+.card {
+    width: 450px;
+    height: 100%;
+    background-color: #756268;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.card img{
+    border-radius: 20px;
+}
